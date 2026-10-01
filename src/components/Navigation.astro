@@ -6,7 +6,7 @@ interface Props {
 ---
 
 <nav class="site-nav" aria-label="Main navigation">
-  <div class="nav-inner">
+  <div class="nav-inner content-column">
     <a href="#about" class="nav-link">About</a>
     <a href="#experiences" class="nav-link">Experiences</a>
     <a href="#worlds" class="nav-link">Worlds</a>
@@ -16,12 +16,10 @@ interface Props {
 
 <style>
   .site-nav {
-    padding: 1.75rem 2rem;
+    padding: 1.75rem 0;
   }
 
   .nav-inner {
-    max-width: 680px;
-    margin: 0 auto;
     display: flex;
     gap: 2.5rem;
     align-items: center;
@@ -48,7 +46,7 @@ interface Props {
 
   @media (max-width: 768px) {
     .site-nav {
-      padding: 1.25rem 1.5rem;
+      padding: 1.25rem 0;
     }
 
     .nav-inner {
@@ -62,7 +60,7 @@ interface Props {
 
   @media (max-width: 480px) {
     .site-nav {
-      padding: 1rem 1.25rem;
+      padding: 1rem 0;
     }
 
     .nav-inner {

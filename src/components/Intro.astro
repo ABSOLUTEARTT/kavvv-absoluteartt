@@ -1,0 +1,178 @@
+---
+// Intro/Hero section with portrait and signature watermark
+---
+
+<section id="about" class="intro" aria-label="Introduction">
+  <div class="content-column">
+    <p class="intro-greeting">
+      Hi, I'm <span class="wordmark-container">KAVVV ⌁</span>
+    </p>
+
+    <div class="intro-hero">
+      <img
+        src="/images/kavvv.jpeg"
+        alt="Portrait of KAVVV ⌁"
+        class="intro-portrait"
+        width="64"
+        height="64"
+        loading="eager"
+      />
+      <div class="intro-titles">
+        <h1 class="intro-headline">Auteur · Visualist</h1>
+        <p class="intro-tagline">i make films, images & worlds</p>
+      </div>
+    </div>
+
+    <div class="intro-signature-bg" aria-hidden="true">
+      <img
+        src="/images/kavvv_logo.png"
+        alt=""
+        class="intro-signature-img"
+        loading="eager"
+      />
+    </div>
+
+    <p class="intro-bio">
+      I work at the intersection of cinema, design, psychology and emerging technologies. As
+      an Auteur and Visualist, I make films, build worlds and explore the emotional and sensory
+      dimensions of storytelling across image, sound, music and interactive experiences.
+    </p>
+  </div>
+</section>
+
+<style>
+  .intro {
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .intro-greeting {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.02em;
+  }
+
+  .wordmark-container {
+    position: relative;
+    display: inline-block;
+  }
+
+  .intro-hero {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .intro-portrait {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    filter: grayscale(100%);
+  }
+
+  .intro-titles {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .intro-headline {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: #222;
+    letter-spacing: 0.01em;
+  }
+
+  .intro-tagline {
+    font-family: 'Cardo', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.15rem;
+    color: #777;
+    line-height: 1.4;
+  }
+
+  .intro-signature-bg {
+    position: absolute;
+    top: 0.25rem;
+    left: 50%;
+    transform: translateX(-42%);
+    width: 680px;
+    max-width: 90vw;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .intro-signature-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .intro-bio {
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: #555;
+    max-width: 560px;
+    position: relative;
+    z-index: 2;
+  }
+
+  @media (max-width: 768px) {
+    .intro-headline {
+      font-size: 1.75rem;
+    }
+
+    .intro-tagline {
+      font-size: 1rem;
+    }
+
+    .intro-signature-bg {
+      width: 500px;
+      max-width: 95vw;
+      top: 0.25rem;
+      opacity: 0.45;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .intro {
+      padding-top: 1.5rem;
+    }
+
+    .intro-hero {
+      gap: 0.75rem;
+    }
+
+    .intro-portrait {
+      width: 52px;
+      height: 52px;
+    }
+
+    .intro-headline {
+      font-size: 1.45rem;
+    }
+
+    .intro-tagline {
+      font-size: 0.9rem;
+    }
+
+    .intro-bio {
+      font-size: 0.85rem;
+    }
+  }
+</style>

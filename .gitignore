@@ -1,0 +1,22 @@
+# build output
+dist/
+
+# node modules
+node_modules/
+
+# environment variables
+.env
+.env.production
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Astro
+.astro/

@@ -1,0 +1,40 @@
+---
+// Section separator — uses the wavy line asset from the design
+---
+
+<div class="separator-wrap" aria-hidden="true">
+  <img
+    src="/images/separator.png"
+    alt=""
+    class="separator"
+    width="60"
+    height="8"
+    loading="lazy"
+  />
+</div>
+
+<style>
+  .separator-wrap {
+    padding: 0 2rem;
+    max-width: calc(680px + 4rem);
+    margin: 0 auto;
+  }
+
+  .separator {
+    display: block;
+    width: 60px;
+    height: auto;
+    margin: 2.5rem 0;
+    opacity: 0.5;
+  }
+
+  @media (max-width: 480px) {
+    .separator-wrap {
+      padding: 0 1.25rem;
+    }
+
+    .separator {
+      margin: 2rem 0;
+    }
+  }
+</style>

@@ -1,5 +1,35 @@
 /* src/styles/global.css */
 
+:root {
+  --bg-color: #fff;
+  --text-main: #333;
+  --text-heading: #222;
+  --text-medium: #444;
+  --text-muted: #555;
+  --text-light: #777;
+  --text-lighter: #888;
+  --text-lightest: #999;
+  --selection-bg: #222;
+  --selection-text: #fff;
+  --image-invert: 0;
+  --photo-brightness: 1;
+}
+
+html.dark {
+  --bg-color: #111111;
+  --text-main: #d4d4d4;
+  --text-heading: #f4f4f4;
+  --text-medium: #c2c2c2;
+  --text-muted: #a3a3a3;
+  --text-light: #888888;
+  --text-lighter: #777777;
+  --text-lightest: #666666;
+  --selection-bg: #f4f4f4;
+  --selection-text: #111111;
+  --image-invert: 1;
+  --photo-brightness: 0.85;
+}
+
 /* 1. CSS Reset */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -18,12 +48,13 @@ html {
 /* 2. Base styles */
 body {
   font-family: 'Lato', sans-serif;
-  color: #333;
-  background: #fff;
+  color: var(--text-main);
+  background: var(--bg-color);
   line-height: 1.7;
   font-size: 14px; /* Reduced slightly to match the smaller editorial scale */
   font-weight: 300;
   -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 img {
@@ -37,7 +68,7 @@ a {
 }
 
 a:focus-visible {
-  outline: 1px dashed #333;
+  outline: 1px dashed var(--text-main);
   outline-offset: 4px;
 }
 
@@ -48,15 +79,17 @@ a:focus-visible {
   font-weight: 400;
   font-size: 1.75rem;
   line-height: 1.1;
-  color: #222;
+  color: var(--text-heading);
   letter-spacing: 0.01em;
+  transition: color 0.3s ease;
 }
 
 .text-micro {
   font-size: 0.65rem; /* ~10px or smaller for the tiny text in mockup */
-  color: #777;
+  color: var(--text-light);
   letter-spacing: 0.03em;
   line-height: 1.5;
+  transition: color 0.3s ease;
 }
 
 /* 4. Layout */
@@ -76,8 +109,8 @@ a:focus-visible {
 
 /* 6. Selection color */
 ::selection {
-  background: #222;
-  color: #fff;
+  background: var(--selection-bg);
+  color: var(--selection-text);
 }
 
 /* ─── 7. Subtle motion: scroll reveals ─── */

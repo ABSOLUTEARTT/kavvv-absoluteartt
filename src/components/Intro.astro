@@ -52,11 +52,12 @@
     font-family: 'Lato', sans-serif;
     font-size: 0.85rem;
     font-weight: 400;
-    color: #555;
+    color: var(--text-muted);
     margin-bottom: 0.75rem;
     letter-spacing: 0.02em;
     position: relative;
     z-index: 2;
+    transition: color 0.3s ease;
   }
 
   .wordmark-container {
@@ -79,7 +80,8 @@
     border-radius: 50%;
     object-fit: cover;
     flex-shrink: 0;
-    filter: grayscale(100%);
+    filter: grayscale(100%) brightness(var(--photo-brightness));
+    transition: filter 0.3s ease;
   }
 
   .intro-titles {
@@ -93,8 +95,9 @@
     font-weight: 400;
     font-size: 2.2rem;
     line-height: 1.2;
-    color: #222;
+    color: var(--text-heading);
     letter-spacing: 0.01em;
+    transition: color 0.3s ease;
   }
 
   .intro-tagline {
@@ -102,8 +105,9 @@
     font-style: italic;
     font-weight: 400;
     font-size: 1.15rem;
-    color: #777;
+    color: var(--text-light);
     line-height: 1.4;
+    transition: color 0.3s ease;
   }
 
   .intro-signature-bg {
@@ -121,6 +125,8 @@
   .intro-signature-img {
     width: 100%;
     height: auto;
+    filter: invert(var(--image-invert));
+    transition: filter 0.3s ease;
   }
 
   .intro-bio {
@@ -128,10 +134,11 @@
     font-size: 0.9rem;
     font-weight: 600;
     line-height: 1.8;
-    color: #777; /* Lightened from #555 */
+    color: var(--text-light);
     max-width: 560px;
     position: relative;
     z-index: 2;
+    transition: color 0.3s ease;
   }
 
   @media (max-width: 768px) {

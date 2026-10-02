@@ -13,6 +13,8 @@
   --selection-text: #fff;
   --image-invert: 0;
   --photo-brightness: 1;
+  --signature-opacity: 0.85;
+  --signature-brightness: 1;
 }
 
 html.dark {
@@ -28,6 +30,8 @@ html.dark {
   --selection-text: #111111;
   --image-invert: 1;
   --photo-brightness: 0.85;
+  --signature-opacity: 1;
+  --signature-brightness: 1.5;
 }
 
 /* 1. CSS Reset */

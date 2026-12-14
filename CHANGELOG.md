@@ -1,5 +1,15 @@
 # Changelog
 
+## V0.4.0 — GitHub Pages Migration (`kavvv.absoluteartt.com`)
+
+### Hosting & Domain
+- **GitHub Pages Workflow:** Added `.github/workflows/deploy.yml` to build and deploy the static Astro site on every push to `master`.
+- **Custom Domain:** Added `public/CNAME` for `kavvv.absoluteartt.com` and updated `astro.config.mjs`, `public/robots.txt`, and `src/pages/index.astro` accordingly.
+- **Footer Credit:** Replaced `Lightsail` with `GitHub Pages` and bumped version label to `ver 0.4`.
+
+## V0.3.5 — Mobile Navigation Spacing
+- Added mobile `row-gap` in `Navigation.astro` to give clear vertical breathing room between the wrapped `Practice` link and the theme toggle.
+
 ## V0.3.4 — Pixel-Accuracy & Theme Update
 
 ### Visual & Layout (V0.3 Reference Match)
